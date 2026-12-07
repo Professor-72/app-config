@@ -8,7 +8,7 @@
     "ads_targeting_value": "child_true",
     "ads_priority": "google",
     "ads_aom_open_flag": true,
-    "ads_back_press_flag": true,
+    "ads_back_press_flag": false,
     "ads_interstitial_preload_flag": false,
     "ads_native_preload_flag": true,	
     "ads_rewarded_preload_flag": false,
