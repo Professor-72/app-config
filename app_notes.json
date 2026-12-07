@@ -15,7 +15,7 @@
     "ads_violation_btn_flag": false,
     "ads_violation_btn_bg_color": "#000000",
     "ads_violation_btn_txt_color": "#ffffff",
-    "ads_click": 0,
+    "ads_click": 1,
     "ads_recycler_view_position": 4,
     "ads_recycler_view_grid": false,
     "ads_recycler_view_grid_column": 2,  
